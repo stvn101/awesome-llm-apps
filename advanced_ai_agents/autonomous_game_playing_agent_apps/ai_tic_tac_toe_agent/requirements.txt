@@ -114,7 +114,7 @@ pandas==2.2.3
     # via streamlit
 pathlib==1.0.1
     # via -r cookbook/examples/apps/tic_tac_toe/requirements.in
-pillow==11.1.0
+pillow==12.2.0
     # via
     #   -r cookbook/examples/apps/tic_tac_toe/requirements.in
     #   streamlit
@@ -124,7 +124,7 @@ pip-tools==7.4.1
     # via -r cookbook/examples/apps/tic_tac_toe/requirements.in
 protobuf==5.29.3
     # via streamlit
-pyarrow==19.0.1
+pyarrow==23.0.1
     # via streamlit
 pyasn1==0.6.1
     # via
@@ -155,7 +155,7 @@ pyproject-hooks==1.2.0
     #   pip-tools
 python-dateutil==2.9.0.post0
     # via pandas
-python-dotenv==1.0.1
+python-dotenv==1.2.2
     # via
     #   -r cookbook/examples/apps/tic_tac_toe/requirements.in
     #   agno
@@ -170,7 +170,7 @@ referencing==0.36.2
     # via
     #   jsonschema
     #   jsonschema-specifications
-requests==2.32.3
+requests==2.33.0
     # via
     #   google-genai
     #   streamlit
